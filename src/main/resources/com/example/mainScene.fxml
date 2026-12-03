@@ -1,19 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
 <?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
 
 
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="719.0" prefWidth="1147.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="609.0" prefWidth="629.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
    <children>
-      <TableView fx:id="employeeTable" layoutX="142.0" layoutY="99.0" prefHeight="555.0" prefWidth="915.0">
+      <TableView fx:id="employeeTable" layoutX="48.0" layoutY="35.0" prefHeight="380.0" prefWidth="483.0">
         <columns>
-          <TableColumn fx:id="idCol" prefWidth="75.0" text="id" />
-          <TableColumn fx:id="nameCol" prefWidth="298.0" text="Name" />
-            <TableColumn fx:id="cityCol" minWidth="0.0" prefWidth="317.0" text="City" />
-            <TableColumn fx:id="salaryCol" minWidth="0.0" prefWidth="224.0" text="Salary" />
+          <TableColumn fx:id="idCol" prefWidth="54.0" text="id" />
+          <TableColumn fx:id="nameCol" prefWidth="89.0" text="Name" />
+            <TableColumn fx:id="cityCol" minWidth="0.0" prefWidth="186.0" text="City" />
+            <TableColumn fx:id="salaryCol" minWidth="0.0" prefWidth="153.0" text="Salary" />
         </columns>
       </TableView>
+      <Label layoutX="48.0" layoutY="427.0" text="id" />
+      <Label layoutX="118.0" layoutY="427.0" text="név" />
+      <Label layoutX="276.0" layoutY="427.0" text="city" />
+      <Label layoutX="431.0" layoutY="427.0" text="fizu" />
+      <TextField fx:id="idField" layoutX="42.0" layoutY="459.0" prefHeight="25.0" prefWidth="39.0" />
+      <TextField fx:id="nameField" layoutX="81.0" layoutY="459.0" prefHeight="25.0" prefWidth="108.0" promptText="név" />
+      <TextField fx:id="cityField" layoutX="189.0" layoutY="459.0" promptText="város" />
+      <TextField fx:id="salaryField" layoutX="338.0" layoutY="459.0" prefHeight="25.0" prefWidth="191.0" promptText="mennyi" />
+      <Button contentDisplay="CENTER" layoutX="19.0" layoutY="493.0" lineSpacing="20.0" mnemonicParsing="false" onAction="#onClickAddButton" prefHeight="83.0" prefWidth="600.0" text="Báttön" textFill="#0b31da" underline="true">
+         <font>
+            <Font size="42.0" />
+         </font>
+         <effect>
+            <ColorAdjust />
+         </effect>
+      </Button>
    </children>
 </Pane>

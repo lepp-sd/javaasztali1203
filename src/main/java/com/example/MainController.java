@@ -2,17 +2,32 @@ package com.example;
 
 import javafx.fxml.FXML;
 import javafx.collections.FXCollections;
+import javafx.event.ActionEvent;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.cell.PropertyValueFactory;
 import java.util.List;
 import java.util.ArrayList;
+import javafx.scene.control.TextField;
 
 public class MainController {
 
 
     @FXML
     private TableColumn<Employee, String> cityCol;
+
+    
+    @FXML
+    private TextField cityField;
+
+        @FXML
+    private TextField idField;
+
+        @FXML
+    private TextField nameField;
+
+        @FXML
+    private TextField salaryField;
 
     @FXML
     private TableView<Employee> employeeTable;
@@ -25,6 +40,28 @@ public class MainController {
 
     @FXML
     private TableColumn<Employee, Integer> salaryCol;
+
+    @FXML
+    void onClickAddButton(ActionEvent event) {
+        Employee emp = new Employee();
+        emp.setId(Integer.parseInt(idField.getText()));
+        emp.setName(nameField.getText());
+        emp.setCity(cityField.getText());
+        emp.setSalary(Integer.parseInt(salaryField.getText()));
+        
+        employeeTable.getItems().add(emp);
+        clearFields();
+        
+    }
+
+
+    void clearFields(){
+        
+        idField.clear();
+        nameField.clear();
+        cityField.clear();
+        salaryField.clear();
+    }
 
     @FXML 
     void initialize(){
